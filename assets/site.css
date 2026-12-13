@@ -42,6 +42,7 @@ main{max-width:720px;margin:0 auto;padding:8px 22px 80px}
 .step:last-child .rail::before{display:none}
 .node{counter-increment:step;position:relative;z-index:1;margin-top:2px;width:30px;height:30px;border-radius:50%;background:#fff;border:2px solid var(--halo);display:flex;align-items:center;justify-content:center;font-family:"Zen Kaku Gothic New";font-weight:700;font-size:13px;color:var(--halo)}
 .node::before{content:counter(step,decimal-leading-zero)}
+.note-row .node{counter-increment:none}
 .node-warn,.node-tip{border:none;color:#fff;font-size:15px;font-weight:700}
 .node-warn::before,.node-tip::before{content:none} .node-warn{background:var(--warn-bd)} .node-tip{background:var(--tip-bd)}
 .body{padding-bottom:30px;min-width:0}
@@ -109,3 +110,4 @@ body{padding-bottom:72px}
 .tabbar-in a .tn{font:700 10px/1 ui-monospace,monospace;opacity:.65}
 .tabbar-in a.active{background:#1f2b3a;color:#fff}
 .tabbar-in a.active .tn{opacity:.8}
+@media(min-width:1024px){.tabbar-in a{padding:8px 11px}}
